@@ -1,0 +1,75 @@
+[tool.poetry]
+name = "argus"
+version = "1.0.0"
+description = "Argus — AI-powered code intelligence platform. All-seeing, all-knowing."
+authors = ["Shraddha V"]
+readme = "README.md"
+license = "MIT"
+keywords = ["sast", "code-quality", "ai", "security", "anthropic"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Quality Assurance",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+anthropic = "^0.40.0"
+rich = "^13.9.0"
+click = "^8.1.7"
+aiofiles = "^24.1.0"
+pydantic = "^2.10.0"
+pydantic-settings = "^2.7.0"
+# semgrep 1.154+ requires opentelemetry-api >=1.37.0
+# so we align our entire OTEL stack to match
+opentelemetry-api = "^1.37.0"
+opentelemetry-sdk = "^1.37.0"
+opentelemetry-exporter-otlp-proto-grpc = "^1.37.0"
+# opentelemetry-instrumentation 0.58b0 is the beta matching otel-api 1.37.x
+opentelemetry-instrumentation = "^0.58b0"
+jinja2 = "^3.1.4"
+gitpython = "^3.1.43"
+tomli = ">=2.0.1,<2.1.0"
+tomli-w = "^1.1.0"
+python-dotenv = "^1.0.1"
+semgrep = "^1.100.0"
+aiohttp = "^3.11.0"
+orjson = "^3.10.0"
+structlog = "^24.4.0"
+playwright = "^1.49.0"
+pygments = "^2.18.0"
+tiktoken = "^0.8.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+pytest-asyncio = "^0.24.0"
+pytest-cov = "^6.0.0"
+ruff = "^0.8.0"
+mypy = "^1.13.0"
+black = "^24.10.0"
+
+[tool.poetry.scripts]
+argus = "argus.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "S", "B", "A", "C4", "PT"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "--cov=argus --cov-report=term-missing"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

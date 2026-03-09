@@ -1,0 +1,278 @@
+# =============================================================================
+# Argus — .gitignore
+# Covers: macOS, Windows, Linux, Python, Poetry, AWS, IDEs, editors
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# OS — macOS
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+Icon?
+
+# -----------------------------------------------------------------------------
+# OS — Windows
+# -----------------------------------------------------------------------------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# -----------------------------------------------------------------------------
+# OS — Linux
+# -----------------------------------------------------------------------------
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+*.pyw
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+.pyenv/
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+test-results/
+junit.xml
+
+# Type checking & linting
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Profiling
+*.prof
+*.lprof
+
+# -----------------------------------------------------------------------------
+# Poetry
+# -----------------------------------------------------------------------------
+poetry.lock
+.poetry/
+
+# -----------------------------------------------------------------------------
+# AWS
+# -----------------------------------------------------------------------------
+.aws/
+aws-exports.js
+amplify/
+.amplify/
+*.pem
+*.ppk
+cdk.out/
+cdk.context.json
+samconfig.toml
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.lock.hcl
+terraform.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
+
+# -----------------------------------------------------------------------------
+# Secrets & environment
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+secrets/
+**/*secret*
+**/*credential*
+**/*password*
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.csr
+
+# -----------------------------------------------------------------------------
+# Argus app
+# -----------------------------------------------------------------------------
+argus-reports/
+argus-cache/
+*.argus-cache
+.argus/
+
+# -----------------------------------------------------------------------------
+# IDEs — VS Code
+# -----------------------------------------------------------------------------
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.code-workspace
+.history/
+
+# IDEs — JetBrains (PyCharm, IntelliJ, GoLand, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# IDEs — Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# IDEs — Vim / Neovim
+*.swp
+*.swo
+.netrwhist
+Session.vim
+.vim/
+
+# IDEs — Emacs
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# IDEs — Eclipse
+.project
+.classpath
+.settings/
+.loadpath
+
+# IDEs — Cursor
+.cursor/
+
+# -----------------------------------------------------------------------------
+# Logs & databases
+# -----------------------------------------------------------------------------
+*.log
+*.log.*
+logs/
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# -----------------------------------------------------------------------------
+# Compiled / binary
+# -----------------------------------------------------------------------------
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.a
+*.lib
+*.out
+*.app
+
+# -----------------------------------------------------------------------------
+# Archives
+# -----------------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+*.xz
+*.gz
+
+# -----------------------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------------------
+.cache/
+tmp/
+temp/
+.tmp/
+*.bak
+*.backup
+*.orig
+*.patch
+*.diff
+node_modules/
